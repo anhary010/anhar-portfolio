@@ -77,11 +77,17 @@ window.CONTENT = {
           "إلى جانب نظام البطاقات، كتبت وحرّرت النصوص الجدارية بالعربية والإنجليزية، وأعددت سجل الأعمال وجدول التركيب، ونسّقت المتطلبات مع الفنانين المشاركين. وأعرض أيضًا لوحة من أعمالي، «جدايل أمي» (١٠٠ × ٥٠ سم): أمٌّ تضفر شعر ابنتها، لفتة عناية بسيطة."
         ]
       },
-      images: ["apple-wallcards-1", "apple-wallcards-2", "apple-wallcards-3", "apple-wallcard-braids"],
+      images: ["apple-opening-1", "apple-opening-2", "apple-opening-3", "apple-opening-4", "apple-wallcards-1", "apple-wallcards-2", "apple-wallcards-3", "apple-wallcard-braids"],
+      videos: [
+        { src: "video/apple-trailer-16x9.mp4", poster: "video/apple-trailer-16x9-poster.jpg", wide: true, title: { en: "Exhibition film · 2:10", ar: "فيلم المعرض · ٢:١٠" } },
+        { src: "video/apple-short-9x16.mp4", poster: "video/apple-short-9x16-poster.jpg", portrait: true, title: { en: "Opening night in 30 seconds", ar: "ليلة الافتتاح في ٣٠ ثانية" } },
+        { src: "video/apple-works-9x16.mp4", poster: "video/apple-works-9x16-poster.jpg", portrait: true, title: { en: "The works", ar: "الأعمال" } },
+        { src: "video/apple-team-9x16.mp4", poster: "video/apple-team-9x16-poster.jpg", portrait: true, title: { en: "Meet the team", ar: "اللي ورا التفاحة" } }
+      ],
       links: [ { href: "files/The-Individual-Apple-Label-System.pdf", label: { en: "Open the label system (PDF)", ar: "افتح نظام البطاقات التعريفية (PDF)" } } ],
       facts: [
         { k: { en: "Curator", ar: "القيّمة" }, v: { en: "Rawan Al-Qahtani", ar: "روان القحطاني" } },
-        { k: { en: "Venue", ar: "المكان" }, v: { en: "Shashai Studio – F05", ar: "استوديو شاشاي – F05" } },
+        { k: { en: "Venue", ar: "المكان" }, v: { en: "Shashai Studio – F05, JAX, Riyadh", ar: "استوديو شاشاي – F05، جاكس، الرياض" } },
         { k: { en: "Dates", ar: "التواريخ" }, v: { en: "3–5 December 2026 · 4–11 PM", ar: "٣–٥ ديسمبر ٢٠٢٦ · ٤–١١ مساءً" } },
         { k: { en: "Works", ar: "الأعمال" }, v: { en: "8 works · 7 artists", ar: "٨ أعمال · ٧ فنانين" } },
         { k: { en: "Languages", ar: "اللغات" }, v: { en: "Arabic · English", ar: "العربية · الإنجليزية" } }

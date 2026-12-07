@@ -184,5 +184,29 @@
   "h": 1280,
   "src": "src-apple-poster.jpeg",
   "bytes": 155370
+ },
+ "apple-opening-1": {
+  "w": 1600,
+  "h": 1069,
+  "src": "opening photos 2026-12 1.jpg",
+  "bytes": 71266
+ },
+ "apple-opening-2": {
+  "w": 1600,
+  "h": 1069,
+  "src": "opening photos 2026-12 2.jpg",
+  "bytes": 96391
+ },
+ "apple-opening-3": {
+  "w": 1600,
+  "h": 1069,
+  "src": "opening photos 2026-12 3.jpg",
+  "bytes": 121178
+ },
+ "apple-opening-4": {
+  "w": 1600,
+  "h": 1069,
+  "src": "opening photos 2026-12 4.jpg",
+  "bytes": 118169
  }
 }

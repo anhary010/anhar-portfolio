@@ -48,6 +48,11 @@ else {
     if (!p.year) errors.push(`projects[${i}].year missing`);
     img(p.cover, `projects[${i}].cover`); (p.images || []).forEach((s, j) => img(s, `projects[${i}].images[${j}]`));
     walk({ title: p.title, role: p.role, blurb: p.blurb, tag: p.tag, body: p.body, facts: p.facts }, `projects[${i}]`);
+    (p.videos || []).forEach((v, j) => {
+      if (v.src) { for (const f of [v.src, v.poster].filter(Boolean)) if (!fs.existsSync(path.join(root, 'site', f))) errors.push(`projects[${i}].videos[${j}]: missing file site/${f}`); }
+      else if (!v.id) errors.push(`projects[${i}].videos[${j}]: needs src or id`);
+      if (v.title) walk(v.title, `projects[${i}].videos[${j}].title`);
+    });
   });
   (C.practice || []).forEach((p, i) => { img(p.image, `practice[${i}].image`); walk(p, `practice[${i}]`); });
   if ((C.practice || []).length !== 4) errors.push('practice must have 4 items');
