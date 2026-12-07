@@ -246,6 +246,10 @@ window.CONTENT = {
         ]
       },
       images: ["mustahel-group"],
+      links: [
+        { href: "https://anhary010.github.io/mustahal-site/", label: { en: "Open the club platform", ar: "افتح منصة النادي" } },
+        { href: "files/Mustahel-Student-Club.pdf", label: { en: "Club file (PDF)", ar: "ملف النادي (PDF)" } }
+      ],
       facts: [ { k: { en: "Highlights", ar: "أبرز الفعاليات" }, v: { en: "International Museum Day at the Black Gold Museum · talks and public programmes", ar: "اليوم العالمي للمتاحف في متحف الذهب الأسود · جلسات وبرامج عامة" } } ]
     },
     {
