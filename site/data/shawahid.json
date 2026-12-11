@@ -1,7 +1,12 @@
 {
  "channel": "https://www.youtube.com/@SHAWAHID-0",
- "updated": "2026-12-05T20:40:33Z",
+ "updated": "2026-12-11T15:22:20Z",
  "videos": [
+  {
+   "id": "LN2XNgNmSuw",
+   "title": "مين رسم طريقك في المتحف؟ | خلف الزجاج 06",
+   "published": "2026-12-11"
+  },
   {
    "id": "3u5zAp9HbYY",
    "title": "ليش ما تشوف أغلب مجموعة المتحف؟ | خلف الزجاج 04",
@@ -36,11 +41,6 @@
    "id": "oHibAi28bKA",
    "title": "ذاكرة المكان | قراءة فنية لأعمال Rachel Whiteread",
    "published": "2026-09-11"
-  },
-  {
-   "id": "2IieYpjJtJU",
-   "title": "أنت ما تشوف كل شيء… حتى في الفن!",
-   "published": "2026-09-04"
   }
  ]
 }
